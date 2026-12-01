@@ -1991,6 +1991,34 @@
             "ipso_version": "v2"
         },
         {
+            "id": "uc601",
+            "name": "UC601",
+            "description": "Smart Switch Witn Power Meter",
+            "catalog": "uc",
+            "sn": "6892",
+            "pn": ["000"],
+            "deveui": "24e124892",
+            "device_profile": ["ClassC-OTAA"],
+            "codec": "vendors/milesight-iot/uc-series/uc601/uc601-codec.json",
+            "decoder_script": "vendors/milesight-iot/uc-series/uc601/uc601-decoder.js",
+            "encoder_script": "vendors/milesight-iot/uc-series/uc601/uc601-encoder.js",
+            "ipso_version": "v2"
+        },
+        {
+            "id": "uc611",
+            "name": "UC611",
+            "description": "Smart Switch With Dry Contact",
+            "catalog": "uc",
+            "sn": "6893",
+            "pn": ["000"],
+            "deveui": "24e124893",
+            "device_profile": ["ClassC-OTAA"],
+            "codec": "vendors/milesight-iot/uc-series/uc611/uc611-codec.json",
+            "decoder_script": "vendors/milesight-iot/uc-series/uc611/uc611-decoder.js",
+            "encoder_script": "vendors/milesight-iot/uc-series/uc611/uc611-encoder.js",
+            "ipso_version": "v2"
+        },
+        {
             "id": "uc701_cn",
             "name": "UC701-CN",
             "description": "Split Air Conditioner Controller",
