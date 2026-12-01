@@ -109,7 +109,21 @@ for source_file in "${source_files[@]}"; do
     mkdir -p "$(dirname "$target_file")"
 
     if [ ! -f "$target_file" ] || ! cmp -s "$source_file" "$target_file"; then
+      # SensorDecoders 镜像约定 RAW_VALUE = 0x00（输出可读枚举）。源仓库通常为
+      # 非零值，直接覆盖会让镜像的枚举退化成原始数字，因此覆盖后保留目标侧的 0x00。
+      preserve_raw_value=false
+      if [ -f "$target_file" ] && grep -q '^var RAW_VALUE = 0x00;' "$target_file"; then
+        if grep -qE '^var RAW_VALUE = 0x[0-9a-fA-F]*[1-9a-fA-F][0-9a-fA-F]*;' "$source_file"; then
+          preserve_raw_value=true
+        fi
+      fi
+
       cp "$source_file" "$target_file"
+
+      if [ "$preserve_raw_value" = true ]; then
+        sed -i.bak 's/^var RAW_VALUE = 0x[0-9a-fA-F]*\([1-9a-fA-F][0-9a-fA-F]*\);/var RAW_VALUE = 0x00;/' "$target_file"
+        rm -f "${target_file}.bak"
+      fi
     fi
   elif [ -f "$target_file" ]; then
     rm "$target_file"
