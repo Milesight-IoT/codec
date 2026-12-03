@@ -1,6 +1,6 @@
 {
-    "date": "2026-12-01",
-    "version": "1.5.76",
+    "date": "2026-12-03",
+    "version": "1.5.77",
     "vendors": "vendors.json",
     "link": "https://github.com/Milesight-IoT/codec/archive/refs/heads/release.zip"
 }
