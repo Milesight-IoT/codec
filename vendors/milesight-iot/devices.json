@@ -2031,6 +2031,20 @@
             "decoder_script": "vendors/milesight-iot/uc-series/uc701/uc701-decoder.js",
             "encoder_script": "vendors/milesight-iot/uc-series/uc701/uc701-encoder.js",
             "ipso_version": "v2"
+        },
+        {
+            "id": "uc701_v2",
+            "name": "UC701 V2",
+            "description": "Split Air Conditioner Controller",
+            "catalog": "uc",
+            "sn": "6557",
+            "pn": ["000"],
+            "deveui": "24e124557",
+            "device_profile": ["ClassC-OTAA", "ClassB-OTAA"],
+            "codec": "vendors/milesight-iot/uc-series/uc701/uc701-codec.json",
+            "decoder_script": "vendors/milesight-iot/uc-series/uc701/uc701-decoder.js",
+            "encoder_script": "vendors/milesight-iot/uc-series/uc701/uc701-encoder.js",
+            "ipso_version": "v2"
         }
     ]
 }
