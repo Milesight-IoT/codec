@@ -16,6 +16,20 @@
             "ipso_version": "v1"
         },
         {
+            "id": "am102_v2",
+            "name": "AM102 V2",
+            "description": "Indoor Ambience Monitoring Sensor",
+            "catalog": "am100",
+            "sn": "6880",
+            "pn": ["003"],
+            "deveui": "24e124880",
+            "device_profile": ["ClassA-OTAA"],
+            "codec": "vendors/milesight-iot/am-series/am102-v2/am102-v2-codec.json",
+            "decoder_script": "vendors/milesight-iot/am-series/am102-v2/am102-v2-decoder.js",
+            "encoder_script": "vendors/milesight-iot/am-series/am102-v2/am102-v2-encoder.js",
+            "ipso_version": "v1"
+        },
+        {
             "id": "am102l",
             "name": "AM102L",
             "description": "Indoor Ambience Monitoring Sensor",
@@ -27,6 +41,20 @@
             "codec": "vendors/milesight-iot/am-series/am102l/am102l-codec.json",
             "decoder_script": "vendors/milesight-iot/am-series/am102l/am102l-decoder.js",
             "encoder_script": "vendors/milesight-iot/am-series/am102l/am102l-encoder.js",
+            "ipso_version": "v1"
+        },
+        {
+            "id": "am102l_v2",
+            "name": "AM102L V2",
+            "description": "Indoor Ambience Monitoring Sensor",
+            "catalog": "am100",
+            "sn": "6880",
+            "pn": ["002"],
+            "deveui": "24e124725",
+            "device_profile": ["ClassA-OTAA"],
+            "codec": "vendors/milesight-iot/am-series/am102l-v2/am102l-v2-codec.json",
+            "decoder_script": "vendors/milesight-iot/am-series/am102l-v2/am102l-v2-decoder.js",
+            "encoder_script": "vendors/milesight-iot/am-series/am102l-v2/am102l-v2-encoder.js",
             "ipso_version": "v1"
         },
         {
@@ -44,6 +72,20 @@
             "ipso_version": "v1"
         },
         {
+            "id": "am103_v2",
+            "name": "AM103 V2",
+            "description": "Indoor Ambience Monitoring Sensor",
+            "catalog": "am100",
+            "sn": "6882",
+            "pn": ["001"],
+            "deveui": "24e124725",
+            "device_profile": ["ClassA-OTAA"],
+            "codec": "vendors/milesight-iot/am-series/am103-v2/am103-v2-codec.json",
+            "decoder_script": "vendors/milesight-iot/am-series/am103-v2/am103-v2-decoder.js",
+            "encoder_script": "vendors/milesight-iot/am-series/am103-v2/am103-v2-encoder.js",
+            "ipso_version": "v1"
+        },
+        {
             "id": "am103l",
             "name": "AM103L",
             "description": "Indoor Ambience Monitoring Sensor",
@@ -55,6 +97,20 @@
             "codec": "vendors/milesight-iot/am-series/am103l/am103l-codec.json",
             "decoder_script": "vendors/milesight-iot/am-series/am103l/am103l-decoder.js",
             "encoder_script": "vendors/milesight-iot/am-series/am103l/am103l-encoder.js",
+            "ipso_version": "v1"
+        },
+        {
+            "id": "am103l_v2",
+            "name": "AM103L V2",
+            "description": "Indoor Ambience Monitoring Sensor",
+            "catalog": "am100",
+            "sn": "6882",
+            "pn": ["000"],
+            "deveui": "24e124725",
+            "device_profile": ["ClassA-OTAA"],
+            "codec": "vendors/milesight-iot/am-series/am103l-v2/am103l-v2-codec.json",
+            "decoder_script": "vendors/milesight-iot/am-series/am103l-v2/am103l-v2-decoder.js",
+            "encoder_script": "vendors/milesight-iot/am-series/am103l-v2/am103l-v2-encoder.js",
             "ipso_version": "v1"
         },
         {
