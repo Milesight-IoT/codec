@@ -121,7 +121,7 @@
 |    65 |  Degree-days-Celsius   | UNITS_DEGREE_DAYS_CELSIUS                    |   Temperature   |
 |    66 | Degree-days-Fahrenheit | UNITS_DEGREE_DAYS_FAHRENHEIT                 |   Temperature   |
 |   120 |          ΔT°F          | UNITS_DELTA_DEGREES_FAHRENHEIT               |   Temperature   |
-|   121 |           K            | UNITS_DELTA_DEGREES_KELVIN                   |   Temperature   |
+|   121 |           ΔK           | UNITS_DELTA_DEGREES_KELVIN                   |   Temperature   |
 |   181 |          K/h           | UNITS_DEGREES_KELVIN_PER_HOUR                |   Temperature   |
 |   182 |         K/min          | UNITS_DEGREES_KELVIN_PER_MINUTE              |   Temperature   |
 |    67 |           a            | UNITS_YEARS                                  |      Time       |
